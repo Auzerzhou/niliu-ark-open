@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--PAGE_META_START-->
+<title>逆流-方舟 · 公益资料分发平台 | 中小学学习资料与题库免费下载</title>
+<meta name="description" content="逆流-方舟是公益性质的中小学资料分发平台，按地区与年级归档学习资料与题库，一所学校一个节点，教师与班主任可免费上传、下载、共建共享，全程不收费。">
+<meta name="keywords" content="公益资料库,学习资料,题库,中小学资料,班主任资料,教案,试卷,免费下载,逆流-方舟,逆流而上你我皆是黑马">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://ark.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="逆流-方舟">
+<meta property="og:title" content="逆流-方舟 · 公益资料分发平台">
+<meta property="og:description" content="公益性质的中小学资料分发平台，按地区与年级归档学习资料与题库，一所学校一个节点，免费上传下载。">
+<meta property="og:url" content="https://ark.example.com/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="逆流-方舟 · 公益资料分发平台">
+<meta name="twitter:description" content="公益性质的中小学资料分发平台，按地区与年级归档学习资料与题库，免费上传下载。">
+<!--PAGE_META_END-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "逆流-方舟",
+  "alternateName": "NILIU-ARK",
+  "url": "https://ark.example.com/",
+  "description": "公益性质的中小学资料分发平台，按地区与年级归档学习资料与题库，一所学校一个节点，教师可免费上传与下载。",
+  "inLanguage": "zh-CN",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "EducationalOrganization",
+    "name": "逆流-方舟",
+    "url": "https://ark.example.com/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" type="image/png" sizes="128x128" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
+<meta property="og:image" content="https://ark.example.com/logo.png">
+<meta name="twitter:image" content="https://ark.example.com/logo.png">
+</head>
+<body>
+
+<div class="grid-veil" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#/">
+    <img class="brand-logo" src="/logo-mark.png" alt="逆流-方舟标志" width="26" height="19" decoding="async">
+    <span class="brand-cn">逆流</span>
+    <span class="brand-sep">/</span>
+    <span class="brand-en">ARK</span>
+  </a>
+  <div class="topbar-right">
+    <button class="donate-btn" id="donate-btn" type="button" aria-label="自愿捐赠支持" title="自愿捐赠支持（非必需）">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 20.2l-1.5-1.36C5.6 14.3 2.8 11.75 2.8 8.7A4.2 4.2 0 017 4.5c1.42 0 2.78.67 3.66 1.8l1.34 1.72 1.34-1.72A4.6 4.6 0 0117 4.5a4.2 4.2 0 014.2 4.2c0 3.05-2.8 5.6-7.7 10.14L12 20.2z"></path>
+      </svg>
+      <span>捐赠</span>
+    </button>
+    <button class="mail-btn" id="mail-btn" type="button" hidden aria-label="私信" title="私信">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2.5" y="5" width="19" height="14" rx="1.6"></rect>
+        <path d="M3 6.5l9 6.2 9-6.2"></path>
+      </svg>
+      <span class="mail-badge" id="mail-badge" hidden>0</span>
+    </button>
+    <div class="topbar-meta">
+      <span class="pulse" aria-hidden="true"></span>
+      <span id="topbar-status">公益 · 非商业 · 共建</span>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="view view-home" id="view-home">
+    <div class="bridge" id="home-bridge">
+      <canvas class="bridge-fx" id="bridge-fx" aria-hidden="true"></canvas>
+      <div class="bridge-vignette" aria-hidden="true"></div>
+      <div class="bridge-scan" aria-hidden="true"></div>
+
+      <div class="bridge-boot" id="bridge-boot" aria-hidden="true">
+        <p>&gt; 载入节点索引 <b>OK</b></p>
+        <p>&gt; 挂载资料仓库 <b>OK</b></p>
+        <p>&gt; 同步实时脉冲 <b>OK</b></p>
+      </div>
+
+      <div class="hud hud-tl">
+        <p class="hud-line"><span class="hud-dot"></span>NILIU-ARK <span class="hud-sep">//</span> 系统运行中</p>
+        <p class="hud-sub">公益性质资料分发 · 非商业</p>
+        <p class="hud-sub">CH-01 / 公有分发通道</p>
+      </div>
+
+      <div class="hud hud-tr">
+        <p class="hud-line" id="bridge-clock">--:--:--</p>
+        <p class="hud-sub">HTTPS · 已加密</p>
+      </div>
+
+      <div class="hud hud-bl">
+        <div class="hud-grid">
+          <div class="hud-cell">
+            <span class="hud-k">NODES</span>
+            <span class="hud-v" id="stat-nodes">—</span>
+            <span class="hud-d">运行节点</span>
+          </div>
+          <div class="hud-cell">
+            <span class="hud-k">SCHOOLS</span>
+            <span class="hud-v" id="stat-schools">—</span>
+            <span class="hud-d">已接入学校</span>
+          </div>
+          <div class="hud-cell">
+            <span class="hud-k">PROVINCES</span>
+            <span class="hud-v" id="stat-provinces">—</span>
+            <span class="hud-d">覆盖省份</span>
+          </div>
+          <div class="hud-cell">
+            <span class="hud-k">FILES</span>
+            <span class="hud-v" id="stat-files">—</span>
+            <span class="hud-d">资料总量</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud hud-br">
+        <p class="hud-k">UPTIME</p>
+        <p class="hud-v hud-v-sm" id="stat-uptime">—</p>
+        <p class="hud-d">持续运行</p>
+      </div>
+
+      <div class="bridge-core">
+        <span class="core-corner core-corner-tl" aria-hidden="true"></span>
+        <span class="core-corner core-corner-tr" aria-hidden="true"></span>
+        <span class="core-corner core-corner-bl" aria-hidden="true"></span>
+        <span class="core-corner core-corner-br" aria-hidden="true"></span>
+        <img class="core-logo" src="/logo.png" alt="逆流-方舟 · NILIU-ARK" width="96" height="86" decoding="async">
+        <p class="core-kicker"><span class="core-kicker-line"></span>代号</p>
+        <h1 class="core-title">逆流<span class="core-dash">—</span>方舟</h1>
+        <p class="core-creed">本网站为公益性质资料分发网站</p>
+        <p class="core-strong">逆流而上，你我皆是黑马。</p>
+        <p class="core-ticker"><span class="core-ticker-dot" aria-hidden="true"></span><span id="bridge-ticker">链路待命 · 等待节点接入</span></p>
+        <div class="core-actions">
+          <a class="core-btn core-btn-solid" href="#/login" id="home-primary">
+            <span id="home-primary-label">管理员登入</span>
+            <span class="core-glyph" aria-hidden="true" id="home-primary-glyph">→</span>
+          </a>
+          <a class="core-btn" href="#/create">
+            <span>创建新节点</span>
+            <span class="core-glyph" aria-hidden="true">＋</span>
+          </a>
+          <a class="core-btn" href="#/library" title="资料库仅对已登录的管理员开放">
+            <span>进入资料库</span>
+            <span class="core-glyph" aria-hidden="true">↓</span>
+          </a>
+          <a class="core-btn" href="#/network" title="节点拓扑实时脉冲">
+            <span>节点拓扑</span>
+            <span class="core-glyph" aria-hidden="true">◉</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="bridge-scroll" aria-hidden="true">SCROLL <span>↓</span></p>
+    </div>
+    <!-- 公告条：有公告时才显示，内容来自 /api/announcements -->
+    <div class="home-announce" id="home-announce" hidden></div>
+
+    <div class="home-strip">
+      <span>01 — 年级定位</span>
+      <span>02 — 学校归属</span>
+      <span>03 — 独立密码</span>
+      <span>04 — 确认开通</span>
+    </div>
+
+    <div class="home-join" aria-label="如何加入">
+      <div class="join-head">
+        <p class="kicker"><span class="kicker-line"></span>如何加入</p>
+        <h2 class="join-title">三步接入，一所学校一个节点</h2>
+        <p class="join-sub">节点就是你所在学校的资料入口。建好之后，本校老师用同一个入口浏览、下载与上传，按地区与年级各归各位。</p>
+      </div>
+
+      <ol class="join-steps">
+        <li class="join-step">
+          <span class="join-no">01</span>
+          <h3>创建节点</h3>
+          <p>选择就读年级与省份学校，设置独立密码，勾选同意隐私协议与免责声明，即创建完成，3 分钟内可做完。</p>
+        </li>
+        <li class="join-step">
+          <span class="join-no">02</span>
+          <h3>提交认证</h3>
+          <p>新节点默认「待认证」：可浏览资料库、可下载资料，暂不能上传与生成分享链接。</p>
+        </li>
+        <li class="join-step">
+          <span class="join-no">03</span>
+          <h3>解锁全部权限</h3>
+          <p>网站管理员核对通过后，节点自动解锁上传、分享、反馈跟进等全部功能，当前状态在控制台随时可见。</p>
+        </li>
+      </ol>
+
+      <div class="join-foot">
+        <a class="btn btn-solid" href="#/create">
+          <span>立即创建节点</span>
+          <span class="btn-glyph" aria-hidden="true">＋</span>
+        </a>
+        <p class="join-note">
+          已有节点请直接<a href="#/login">管理员登入</a>。本站为公益性质、不收取任何费用，资料版权归原作者所有。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view view-stage" id="view-stage" hidden></section>
+
+</main>
+
+<footer class="foot">
+  <span id="foot-left">代号：逆流-方舟 · 公益性质资料分发平台</span>
+  <span class="foot-host">ark.example.com</span>
+  <span class="foot-right">
+    <a href="/announcements">公告</a>
+    <a href="/changelog">更新日志</a>
+    <a href="/help">帮助中心</a>
+    <a href="/rights">创作者权益保护</a>
+    <a href="/about">关于</a>
+    <a href="/faq">常见问题</a>
+    <a href="/privacy">隐私协议</a>
+    <a href="/privacy">免责声明</a>
+  </span>
+</footer>
+
+<!-- 全屏强制阅读协议 -->
+<div class="agreement" id="agreement" hidden aria-modal="true" role="dialog" aria-labelledby="agreement-title">
+  <div class="agreement-inner">
+    <div class="agreement-head">
+      <div>
+        <p class="agreement-kicker">阅读确认</p>
+        <h2 id="agreement-title">隐私协议与免责声明</h2>
+      </div>
+      <span class="agreement-badge">全文需阅读至末尾</span>
+    </div>
+
+    <div class="agreement-body" id="agreement-body" tabindex="0">
+      <h3>一、隐私协议</h3>
+      <p>1.1 「代号：逆流-方舟」（以下简称"本平台"）为公益性质资料分发平台。为向你提供节点创建与资料分发服务，我们在你创建节点时收集以下信息：就读年级、所在省份、学校名称、以及由你设置的节点管理员密码。</p>
+      <p>1.2 上述信息中，就读年级、省份、学校名称将作为该节点的公开标识，用于同校用户的归属识别与资料检索；该信息不包含你的真实姓名、学号、联系方式等个人身份信息，我们也不会主动要求你提供此类信息。</p>
+      <p>1.3 节点管理员密码仅以加盐哈希（PBKDF2-SHA256）形式存储，本平台无法还原、无法查看你的原始密码，也无法通过任何方式向你索取明文密码。请务必自行妥善保管。</p>
+      <p>1.4 本平台不会将上述信息出售、出租或以其他方式提供给任何第三方，也不会用于广告投放与商业推广。数据存储于 Cloudflare 提供的边缘网络与 KV 存储中。</p>
+      <p>1.5 你可以在任何时候申请删除你的节点及与之关联的全部数据。节点删除后，相关数据将在合理期限内从本平台存储中清除。</p>
+      <p>1.6 若你未满 14 周岁，请在监护人知情并同意的前提下使用本平台。</p>
+
+      <h3>二、免责声明</h3>
+      <p>2.1 本平台为公益性质、非商业用途的资料分发平台，仅提供节点创建与资料存放的技术能力，不对节点内资料的来源、真实性、准确性、完整性作出任何明示或默示的保证。</p>
+      <p>2.2 节点内上传、传播的全部资料，其著作权及其他权利归原作者或权利人所有。节点管理员在创建与运营节点时，应当确保其上传内容已获得合法授权，或属于可合法传播的范围。</p>
+      <p>2.3 如权利人认为节点内容侵犯其合法权益，可向本平台提出通知，本平台将依法采取删除、屏蔽等必要措施。</p>
+      <p>2.4 严禁利用本平台上传、存储、传播任何违反中华人民共和国法律法规的内容，包括但不限于：侵犯著作权的内容、淫秽色情内容、暴力恐怖内容、危害国家安全的内容、以及其他违法违规信息。</p>
+      <p>2.5 严禁将本平台用于任何商业牟利行为，包括但不限于：售卖资料、设置付费门槛、发布广告、引流至商业平台。</p>
+      <p>2.6 因节点管理员自身原因（包括密码泄露、误操作、违规内容）导致的一切后果，由该节点管理员自行承担，本平台不承担连带责任。</p>
+      <p>2.7 本平台可能因维护、升级、网络故障、不可抗力等原因暂停服务，因此造成的不便与损失，本平台不承担赔偿责任。</p>
+      <p>2.8 你使用本平台即视为已充分理解并接受上述条款。本平台保留在必要时修订本协议的权利，修订后的条款将在本页面公布。</p>
+
+      <h3>三、确认</h3>
+      <p>3.1 勾选"我已阅读并同意"即表示：你已完整阅读并理解上述隐私协议与免责声明，同意本平台按上述方式收集与使用你提供的节点信息，并承诺遵守平台规则与相关法律法规。</p>
+      <p class="agreement-end">— 协议结束 —</p>
+    </div>
+
+    <div class="agreement-foot">
+      <label class="check" id="agree-label">
+        <input type="checkbox" id="agree-check" disabled>
+        <span class="check-box" aria-hidden="true"></span>
+        <span class="check-text">我已阅读并同意《隐私协议与免责声明》</span>
+      </label>
+      <div class="agreement-actions">
+        <button class="btn btn-quiet" type="button" id="agree-cancel">返回修改</button>
+        <button class="btn btn-solid" type="button" id="agree-submit" disabled>同意并创建节点</button>
+      </div>
+      <p class="agreement-hint" id="agreement-hint">请向下滚动阅读完整内容</p>
+    </div>
+  </div>
+</div>
+
+<!-- 下载授权提示 -->
+<div class="dl-gate" id="dl-gate" hidden aria-modal="true" role="dialog" aria-labelledby="dl-gate-title">
+  <div class="dl-gate-inner">
+    <p class="agreement-kicker">下载确认</p>
+    <h2 class="dl-gate-title" id="dl-gate-title">资料来源于<em class="dl-gate-source" id="dl-gate-source">—</em><span class="dl-gate-tail" id="dl-gate-tail">，仅供内部教学参考，未经授权不得传播。</span></h2>
+    <div class="dl-gate-meta">
+      <span id="dl-gate-name">—</span>
+      <span id="dl-gate-size">—</span>
+    </div>
+    <p class="dl-gate-license" id="dl-gate-license" hidden>—</p>
+    <div class="dl-gate-actions">
+      <button class="btn btn-quiet" type="button" id="dl-gate-cancel">取消</button>
+      <button class="btn btn-solid" type="button" id="dl-gate-ok">
+        <span>我已知悉，开始下载</span>
+        <span class="btn-glyph" aria-hidden="true">↓</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 通用操作面板（举报 / 有误上报 / 分享链接） -->
+<div class="sheet" id="sheet" hidden aria-modal="true" role="dialog" aria-labelledby="sheet-title">
+  <div class="sheet-card">
+    <div class="sheet-head">
+      <h2 id="sheet-title">操作</h2>
+      <button class="sheet-x" type="button" id="sheet-close" aria-label="关闭">×</button>
+    </div>
+    <div class="sheet-body" id="sheet-body"></div>
+    <div class="sheet-foot" id="sheet-foot"></div>
+  </div>
+</div>
+
+<!-- 自愿捐赠（首次访问自动提示一次，随时可关，不强制） -->
+<div class="donate" id="donate" hidden aria-modal="true" role="dialog" aria-labelledby="donate-title">
+  <div class="donate-card">
+    <button class="donate-x" id="donate-close" type="button" aria-label="关闭">×</button>
+    <p class="donate-kicker">VOLUNTARY · 自愿赞助</p>
+    <h2 class="donate-title" id="donate-title">如果这里帮到了你，可以请方舟一点算力</h2>
+    <p class="donate-voluntary">完全自愿 · 不捐赠同样可以使用全部功能 · 本站没有任何付费内容</p>
+    <div class="donate-body">
+      <p>逆流-方舟是公益性质的资料分发平台，所有资料免费，不加锁、不插广告、不卖会员。</p>
+      <p>由于我们需维护网站更新和问题修复，并且可能在后续需订阅 Cloudflare Workers 和 R2、KV 的高级计划以维持网站正常运行，所以如果您有能力可自愿选择赞助，感谢。</p>
+      <p class="donate-quiet">赞助是单向支持，不产生任何权益：不换取资料、不影响审核、不改变配额、不授予特权。</p>
+    </div>
+    <div class="donate-qr">
+      <img src="/donate-qr.example.png" alt="微信赞赏码，可自愿扫码赞助" width="220" height="220" loading="lazy" decoding="async">
+      <p class="donate-qr-tip">微信扫码 · 金额随意 · 一分也是心意</p>
+    </div>
+    <div class="donate-foot">
+      <button class="btn btn-solid" id="donate-ok" type="button">知道了，谢谢</button>
+      <p class="donate-foot-note">不确定要不要给？那就先不给，把资料用起来更值。</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/app.js" type="module"></script>
+</body>
+</html>

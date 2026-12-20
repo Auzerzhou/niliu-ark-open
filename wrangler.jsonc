@@ -1,0 +1,52 @@
+{
+  "name": "niliu-ark",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-01",
+  "observability": {
+    "enabled": true
+  },
+  /* 邮件通道的非敏感配置。发信账号与密码走 wrangler secret：
+     MAIL_ACCOUNT_EMAIL / MAIL_ACCOUNT_PASSWORD，不进代码、不进 KV。 */
+  "vars": {
+    "MAIL_ACCOUNT_ID": "YOUR_MAIL_ACCOUNT_ID",
+    "MAIL_ACCOUNT_NAME": "逆流-方舟 用户服务"
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    /* 必须先经过 Worker：否则 /about、/faq、/privacy 这类没有实体文件的路径
+       会被 assets 的 SPA 回退直接返回 index.html，点击「关于」就停在首页 */
+    "run_worker_first": true,
+    "not_found_handling": "single-page-application"
+  },
+  /* 换成自己的域名；没有自定义域名就先把整段 routes 删掉，用 workers.dev 子域先跑 */
+  "routes": [
+    {
+      "pattern": "ark.example.com",
+      "custom_domain": true
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "NODES",
+      "id": "0000000000000000000000000000000000"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "niliu-ark-files"
+    }
+  ],
+  /* 三条定时线，各自独立、互不阻塞（scheduled 里按 cron 字符串分流）：
+     "7 * * * *"   收上传区的件：文件拖进 WebDAV 后最长一小时自己进资料库，单次最多 8 份
+     "12 * * * *"  故障自检 + 邮件遥控收件：通道不通 / 收件停摆 / 上传区积压 / 写入额度用尽发告警，同时读收件箱执行 STAT · DL · MUTE
+     "2 8 * * *"   方舟晨报：每天 08:02 一封站况汇总给站点主人 */
+  "triggers": {
+    "crons": ["7 * * * *", "12 * * * *", "2 8 * * *"]
+  }
+}
+
+/* 邮件遥控允许的发件邮箱（可选）：默认只认站点主人在「通知邮箱」里绑定的那个地址。
+   要额外放行别的邮箱，在 Cloudflare 后台加环境变量 REMOTE_ALLOW，
+   多个用英文逗号隔开，例如 "a@x.com,b@y.com"。 */

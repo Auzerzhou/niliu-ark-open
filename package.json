@@ -1,0 +1,29 @@
+{
+  "name": "niliu-ark",
+  "version": "1.4.1",
+  "private": true,
+  "type": "module",
+  "description": "逆流-方舟：面向中小学教师的公益资料分发平台（Cloudflare Workers + KV + R2 + Assets）",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "seo:indexnow": "node scripts/indexnow.mjs"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "workers-kv",
+    "r2",
+    "education",
+    "resource-sharing"
+  ],
+  "author": "Auzer",
+  "license": "MIT",
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
